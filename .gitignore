@@ -1,0 +1,13 @@
+# Compiled binary
+/dedup
+dedup.exe
+
+# Build / coverage artifacts
+/dist/
+*.out
+*.test
+
+# Editor / OS cruft
+.idea/
+.vscode/
+.DS_Store
